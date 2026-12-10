@@ -13,6 +13,7 @@
     feh
     fzf
     handbrake
+    ibisOffice
     imagemagick
     img2pdf
     inkscape

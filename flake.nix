@@ -12,6 +12,7 @@
       url = "github:nix-community/nixvim";
     };
     nix-beutl.url = "github:ToYama170402/nix-beutl";
+    nix-ibis-office.url = "github:ToYama170402/nix-ibis-office";
   };
 
   outputs =
@@ -21,6 +22,7 @@
       nixgl,
       nixvim,
       nix-beutl,
+      nix-ibis-office,
       ...
     }@inputs:
     let
@@ -32,6 +34,7 @@
           nixgl.overlay
           (final: prev: {
             beutl = nix-beutl.packages.${system}.default;
+            ibisOffice = nix-ibis-office.packages.${system}.default;
           })
         ];
       };
