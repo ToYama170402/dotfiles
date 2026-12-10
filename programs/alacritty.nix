@@ -3,7 +3,7 @@
     enable = true;
     settings = {
       font = {
-        size = 16.0;
+        size = 14.0;
         normal = {
           family = "HackGen35 Console";
           style = "Regular";
