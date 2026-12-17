@@ -49,7 +49,10 @@ reader_default = [
   { command = "evince", fork = true, silent = true }
 ]
 
-libreoffice_default = [{ command = "libreoffice", fork = true, silent = true }]
+libreoffice_default = [
+  { command = "libreoffice", fork = true, silent = true },
+  { command = "ibisOffice", fork = true, silent = true }
+]
 
 [extension]
 
