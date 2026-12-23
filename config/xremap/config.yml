@@ -2,7 +2,10 @@ modmap:
   - name: Global
     remap:
       CTRL_R: KEY_PRINT
-      ALT_R: KEY_ESC
+      ALT_R: 
+        held: CTRL_L
+        alone: KEY_ESC
+        alone_timeout_millis: 300
       CapsLock: KEY_ZENKAKUHANKAKU
       KEY_SPACE: 
         held: Shift_L
