@@ -9,6 +9,7 @@
     btop
     discord
     discord-ptb
+    docling
     fastfetch
     feh
     fzf
@@ -22,6 +23,7 @@
     jq
     lazydocker
     lazygit
+    leaf-markdown-viewer
     losslesscut-bin
     mpv
     ncdu
