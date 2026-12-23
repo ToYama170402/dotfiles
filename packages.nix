@@ -22,6 +22,7 @@
     iotop
     joshuto
     jq
+    kdePackages.kdenlive
     lazydocker
     lazygit
     leaf-markdown-viewer

@@ -87,6 +87,16 @@ in
       ];
     };
 
+    kdenlive = {
+      name = "Kdenlive (NixGL)";
+      exec = "${nixGL} ${pkgs.kdePackages.kdenlive}/bin/kdenlive";
+      icon = "kdenlive";
+      categories = [
+        "Graphics"
+        "RasterGraphics"
+      ];
+    };
+
     "org.freecad.FreeCAD" = {
       name = "FreeCAD";
       genericName = "CAD Application";
