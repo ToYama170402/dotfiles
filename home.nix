@@ -86,5 +86,40 @@ in
         "RasterGraphics"
       ];
     };
+
+    "org.freecad.FreeCAD" = {
+      name = "FreeCAD";
+      genericName = "CAD Application";
+      comment = "Feature based Parametric Modeler";
+      exec = "${nixGL} ${pkgs.freecad}/bin/freecad";
+      icon = "org.freecad.FreeCAD";
+      terminal = false;
+      categories = [
+        "Graphics"
+        "Science"
+        "Education"
+        "Engineering"
+        "X-CNC"
+      ];
+      mimeType = [
+        "application/x-extension-fcstd"
+        "model/obj"
+        "image/vnd.dwg"
+        "image/vnd.dxf"
+        "model/vnd.collada+xml"
+        "application/iges"
+        "model/iges"
+        "model/step"
+        "model/step+zip"
+        "model/stl"
+        "application/vnd.shp"
+        "model/vrml"
+      ];
+      settings = {
+        StartupNotify = "true";
+        StartupWMClass = "FreeCAD";
+      };
+    };
+
   };
 }

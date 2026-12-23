@@ -12,6 +12,7 @@
     docling
     fastfetch
     feh
+    freecad
     fzf
     handbrake
     ibisOffice
