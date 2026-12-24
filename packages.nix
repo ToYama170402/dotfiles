@@ -40,6 +40,7 @@
     pavucontrol
     libqalculate
     radeontop
+    sdcv
     slack
     tree
     typst
