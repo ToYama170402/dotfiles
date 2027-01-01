@@ -136,11 +136,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798027720,
-        "narHash": "sha256-2Fp+kFEx7Lb7ddwAdEH6qeRe98+Fg5tL0B6C+n8Decg=",
+        "lastModified": 1798810004,
+        "narHash": "sha256-EkEZBLaFGLLremKnlsTVr04nNt0LSRWAxCFIiEllmwk=",
         "owner": "ToYama170402",
         "repo": "nix-ibis-office",
-        "rev": "ddc5f167525b49c07e7d2cff29423988731015fc",
+        "rev": "6bd8347cd3463c571c741ae7b0459c0655f1f2e7",
         "type": "github"
       },
       "original": {
