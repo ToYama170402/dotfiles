@@ -6,6 +6,7 @@
     bat
     beutl
     blender
+    calculix-ccx # FreeCADでFEMするのに必要
     btop
     discord
     discord-ptb
@@ -14,6 +15,7 @@
     feh
     freecad
     fzf
+    gmsh # FreeCADでFEMするのに必要
     handbrake
     ibisOffice
     imagemagick
