@@ -42,6 +42,7 @@ text_default = [
   { command = "bat", args = [
     "--paging=always",
   ] },
+  { command = "leaf"}
 ]
 
 reader_default = [
@@ -49,9 +50,9 @@ reader_default = [
   { command = "evince", fork = true, silent = true }
 ]
 
-libreoffice_default = [
-  { command = "libreoffice", fork = true, silent = true },
-  { command = "ibisOffice", fork = true, silent = true }
+office_default = [
+  { command = "ibisOffice", fork = true, silent = true },
+  { command = "libreoffice", fork = true, silent = true }
 ]
 
 [extension]
@@ -220,17 +221,17 @@ m3u.app_list = [
   { command = "bat", pager = true },
 ]
 
-odt.inherit = "libreoffice_default"
-odf.inherit = "libreoffice_default"
-ods.inherit = "libreoffice_default"
-odp.inherit = "libreoffice_default"
+odt.inherit = "office_default"
+odf.inherit = "office_default"
+ods.inherit = "office_default"
+odp.inherit = "office_default"
 
-doc.inherit = "libreoffice_default"
-docx.inherit = "libreoffice_default"
-xls.inherit = "libreoffice_default"
-xlsx.inherit = "libreoffice_default"
-ppt.inherit = "libreoffice_default"
-pptx.inherit = "libreoffice_default"
+doc.inherit = "office_default"
+docx.inherit = "office_default"
+xls.inherit = "office_default"
+xlsx.inherit = "office_default"
+ppt.inherit = "office_default"
+pptx.inherit = "office_default"
 
 pdf.inherit = "reader_default"
 
